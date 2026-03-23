@@ -1,0 +1,14 @@
+C:\Users\hp\Desktop\OnlineOrdering\OnlineOrdering\obj\Debug\net10.0\OnlineOrdering.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Desktop\OnlineOrdering\OnlineOrdering\obj\Debug\net10.0\OnlineOrdering.AssemblyInfoInputs.cache
+C:\Users\hp\Desktop\OnlineOrdering\OnlineOrdering\obj\Debug\net10.0\OnlineOrdering.AssemblyInfo.cs
+C:\Users\hp\Desktop\OnlineOrdering\OnlineOrdering\obj\Debug\net10.0\OnlineOrdering.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\OnlineOrdering\OnlineOrdering\bin\Debug\net10.0\OnlineOrdering.exe
+C:\Users\hp\Desktop\OnlineOrdering\OnlineOrdering\bin\Debug\net10.0\OnlineOrdering.deps.json
+C:\Users\hp\Desktop\OnlineOrdering\OnlineOrdering\bin\Debug\net10.0\OnlineOrdering.runtimeconfig.json
+C:\Users\hp\Desktop\OnlineOrdering\OnlineOrdering\bin\Debug\net10.0\OnlineOrdering.dll
+C:\Users\hp\Desktop\OnlineOrdering\OnlineOrdering\bin\Debug\net10.0\OnlineOrdering.pdb
+C:\Users\hp\Desktop\OnlineOrdering\OnlineOrdering\obj\Debug\net10.0\OnlineOrdering.dll
+C:\Users\hp\Desktop\OnlineOrdering\OnlineOrdering\obj\Debug\net10.0\refint\OnlineOrdering.dll
+C:\Users\hp\Desktop\OnlineOrdering\OnlineOrdering\obj\Debug\net10.0\OnlineOrdering.pdb
+C:\Users\hp\Desktop\OnlineOrdering\OnlineOrdering\obj\Debug\net10.0\OnlineOrdering.genruntimeconfig.cache
+C:\Users\hp\Desktop\OnlineOrdering\OnlineOrdering\obj\Debug\net10.0\ref\OnlineOrdering.dll
